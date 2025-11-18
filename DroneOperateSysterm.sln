@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DroneOperateSysterm", "DroneOperateSysterm\DroneOperateSysterm.csproj", "{7A07742A-2669-4B74-BD82-22E3BB05559E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A07742A-2669-4B74-BD82-22E3BB05559E}.Debug|x64.ActiveCfg = Debug|x64
+		{7A07742A-2669-4B74-BD82-22E3BB05559E}.Debug|x64.Build.0 = Debug|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B1E33F0E-D186-4F8B-A31D-4F7E2B4FA5F3}
+	EndGlobalSection
+EndGlobal
